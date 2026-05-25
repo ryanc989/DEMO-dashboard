@@ -95,6 +95,14 @@
   - how verified
   - remaining risks/assumptions
 
+## Demo / Staging Safety Rules
+- This repository is a demo/staging clone. Treat production resources as forbidden.
+- Forbidden Firebase projects for this repo: `fd-dashboard-c`, `fir-overview-44ffe`.
+- Never restore hardcoded production Cloud Functions URLs in frontend stores/composables.
+- Default data mode must remain mock/seed unless explicitly requested by the user.
+- Use `public/mock-data/` (and existing `public/mock-*.json`) as demo data entry points.
+- Do not run or enable workflows/scripts that fetch production Google Sheets or upload to production buckets.
+
 ## Directory-specific notes
 - `src/components/views/GoogleAdsView/`
   - Depends on 3 composables:

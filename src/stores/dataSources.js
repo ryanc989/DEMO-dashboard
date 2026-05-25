@@ -1,16 +1,30 @@
-import { defineStore } from 'pinia';
+﻿import { defineStore } from 'pinia';
 import { ref } from 'vue';
 import { auth } from '@/firebase/config';
 
-const GOOGLE_ADS_URL         = 'https://asia-east1-your-demo-project.cloudfunctions.net/getGoogleAds';
-const META_RAW_URL           = 'https://asia-east1-your-demo-project.cloudfunctions.net/getMetaRaw';
-const META_HISTORY_INDEX_URL = 'https://asia-east1-your-demo-project.cloudfunctions.net/getMetaHistoryIndex';
-const META_HISTORY_URL       = 'https://asia-east1-your-demo-project.cloudfunctions.net/getMetaHistory';
-const ESTIMATES_URL          = 'https://asia-east1-your-demo-project.cloudfunctions.net/getEstimates';
-const SALES_URL              = 'https://asia-east1-your-demo-project.cloudfunctions.net/getSales';
-const MARKETING_URL          = 'https://asia-east1-your-demo-project.cloudfunctions.net/getMarketing';
+const DATA_MODE = (import.meta.env.VITE_DATA_MODE || 'mock').toLowerCase();
+const IS_MOCK_MODE = DATA_MODE !== 'live';
+const FUNCTIONS_BASE_URL = (import.meta.env.VITE_FUNCTIONS_BASE_URL || '').replace(/\/+$/, '');
+
+function getFunctionUrl(name) {
+  if (!FUNCTIONS_BASE_URL) {
+    throw new Error('VITE_FUNCTIONS_BASE_URL 未設定，live 模式無法連線。');
+  }
+  return `${FUNCTIONS_BASE_URL}/${name}`;
+}
+
+const MOCK_PATHS = {
+  sales: '/mock-sales.json',
+  marketing: '/mock-marketing.json',
+  estimates: '/mock-data/estimates.json',
+  googleAds: '/mock-data/google-ads.json',
+  metaRaw: '/mock-data/meta-raw.json',
+  metaHistoryIndex: '/mock-data/meta-history-index.json',
+  metaHistory: '/mock-data/meta-history.json',
+};
 
 async function getAuthHeaders() {
+  if (IS_MOCK_MODE) return {};
   const token = await auth.currentUser?.getIdToken();
   if (!token) throw new Error('尚未登入，無法取得資料。');
   return { Authorization: `Bearer ${token}` };
@@ -23,13 +37,16 @@ async function fetchJson(url) {
   return r.json();
 }
 
-// In-memory cache：同頁面內去重（避免同時多個 component 打同一 API）
-// F5 重整後 cache 自動清空，直接向 Cloud Function 重抓（Storage TTL 5 分鐘接手）
+function fetchMock(key) {
+  const url = MOCK_PATHS[key];
+  if (!url) throw new Error(`Unknown mock key: ${key}`);
+  return fetchJson(url);
+}
+
 const TTL_MS = 5 * 60 * 1000;
 
 export const useDataSourcesStore = defineStore('dataSources', () => {
   const cache = new Map();
-  // 每次強制重整時遞增，各 View watch 此值觸發 loadData()
   const refreshKey = ref(0);
 
   function memoFetch(key, url) {
@@ -42,22 +59,55 @@ export const useDataSourcesStore = defineStore('dataSources', () => {
     return promise;
   }
 
-  const fetchRealSales        = () => memoFetch('sales',     SALES_URL);
-  const fetchRealMarketing    = () => memoFetch('marketing', MARKETING_URL);
-  const fetchEstimates        = () => memoFetch('estimates', ESTIMATES_URL);
-  const fetchGoogleAds        = () => memoFetch('googleAds', GOOGLE_ADS_URL);
+  const fetchRealSales = () => (
+    IS_MOCK_MODE
+      ? memoFetch('sales', MOCK_PATHS.sales)
+      : memoFetch('sales', getFunctionUrl('getSales'))
+  );
+
+  const fetchRealMarketing = () => (
+    IS_MOCK_MODE
+      ? memoFetch('marketing', MOCK_PATHS.marketing)
+      : memoFetch('marketing', getFunctionUrl('getMarketing'))
+  );
+
+  const fetchEstimates = () => (
+    IS_MOCK_MODE
+      ? memoFetch('estimates', MOCK_PATHS.estimates)
+      : memoFetch('estimates', getFunctionUrl('getEstimates'))
+  );
+
+  const fetchGoogleAds = () => (
+    IS_MOCK_MODE
+      ? memoFetch('googleAds', MOCK_PATHS.googleAds)
+      : memoFetch('googleAds', getFunctionUrl('getGoogleAds'))
+  );
+
   function fetchGoogleAdsForce() {
     cache.delete('googleAds');
-    return fetchJson(`${GOOGLE_ADS_URL}?forceRefresh=1`);
+    if (IS_MOCK_MODE) return fetchMock('googleAds');
+    return fetchJson(`${getFunctionUrl('getGoogleAds')}?forceRefresh=1`);
   }
+
   const fetchRealMetaRaw = (since, until) => {
+    if (IS_MOCK_MODE) return memoFetch('metaRaw', MOCK_PATHS.metaRaw);
     if (since && until) {
-      return memoFetch(`metaRaw-${since}-${until}`, `${META_RAW_URL}?since=${since}&until=${until}`);
+      return memoFetch(`metaRaw-${since}-${until}`, `${getFunctionUrl('getMetaRaw')}?since=${since}&until=${until}`);
     }
-    return memoFetch('metaRaw', META_RAW_URL);
+    return memoFetch('metaRaw', getFunctionUrl('getMetaRaw'));
   };
-  const fetchMetaHistoryIndex = () => fetchJson(META_HISTORY_INDEX_URL);
-  const fetchMetaHistory      = (month) => fetchJson(`${META_HISTORY_URL}?month=${month}`);
+
+  const fetchMetaHistoryIndex = () => (
+    IS_MOCK_MODE
+      ? fetchMock('metaHistoryIndex')
+      : fetchJson(getFunctionUrl('getMetaHistoryIndex'))
+  );
+
+  const fetchMetaHistory = (month) => (
+    IS_MOCK_MODE
+      ? fetchMock('metaHistory')
+      : fetchJson(`${getFunctionUrl('getMetaHistory')}?month=${month}`)
+  );
 
   function refreshAll() {
     cache.clear();
@@ -70,3 +120,4 @@ export const useDataSourcesStore = defineStore('dataSources', () => {
     refreshAll, refreshKey,
   };
 });
+

@@ -147,6 +147,14 @@ ROAS colour thresholds for Google Ads: ≥3 green / ≥1 yellow / >0 red / 0 gra
 - Make precise changes only. Do not refactor unrelated code or make incidental cleanup.
 - Turn requests into verifiable outcomes. For bug fixes, reproduce the issue and verify the fix.
 
+## Demo / Staging Guardrails
+
+- This repo is a demo/staging clone. Do not connect to production resources.
+- Forbidden Firebase projects in this repo: `fd-dashboard-c`, `fir-overview-44ffe`.
+- Never hardcode production Cloud Functions URLs or production bucket/project IDs.
+- Keep `VITE_DATA_MODE=mock` as the safe default unless the user explicitly asks for staged live testing.
+- Do not modify code to re-enable production Sheets/credentials pipelines by default.
+
 ## Project Rules
 
 - Follow the existing code style and file structure.

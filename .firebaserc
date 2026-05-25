@@ -1,5 +1,7 @@
 {
   "projects": {
-    "default": "fd-dashboard-c"
+    "default": "your-demo-project-id",
+    "demo": "your-demo-project-id",
+    "staging": "your-staging-project-id"
   }
 }

@@ -246,3 +246,11 @@ Google Sheets API scope: spreadsheets.readonly
 | 每季 | 輪換 Service Account 金鑰（舊金鑰立即停用）|
 | 有人員異動時 | 立即從 `ALLOWED_DOMAINS` 移除或在 Firebase Auth 停用該使用者帳號 |
 | 每半年 | 檢視 GCP IAM 確認無多餘權限 |
+# ⚠️ Demo/Staging 專案警示
+
+本 repository 目前是 **demo/staging clone**，不得使用或覆蓋 production 資源。  
+本檔內容保留為歷史/production 參考，**不應作為此專案的部署流程**。
+
+- 禁用的 Firebase 專案：`fd-dashboard-c`、`fir-overview-44ffe`
+- 請改用 demo/staging 部署文件：[`DEPLOY_DEMO.md`](/c:/Users/User/DEMO-dashboard/DEPLOY_DEMO.md)
+- 預設資料模式應為 `VITE_DATA_MODE=mock`

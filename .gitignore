@@ -4,6 +4,8 @@ node_modules/
 # Environment
 .env
 .env.local
+.env.demo
+.env.demo.local
 functions/.env
 
 # Build

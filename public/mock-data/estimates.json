@@ -1,0 +1,22 @@
+{
+  "data": [
+    {
+      "month": "2026-04",
+      "productCode": "H919CZ",
+      "productName": "H919CZ",
+      "targetQuantity": 120
+    },
+    {
+      "month": "2026-04",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B",
+      "targetQuantity": 90
+    },
+    {
+      "month": "2026-04",
+      "productCode": "TM200",
+      "productName": "TM200",
+      "targetQuantity": 75
+    }
+  ]
+}

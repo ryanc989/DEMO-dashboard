@@ -1,0 +1,9 @@
+{
+  "autoApprove": {
+    "toolUse": true,
+    "commands": ["bash", "create_file", "str_replace", "view"],
+    "maxCost": 10
+  },
+  "assistantMode": "autonomous",
+  "verbosity": "minimal"
+}

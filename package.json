@@ -1,0 +1,40 @@
+{
+  "name": "my-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "update-data": "node scripts/fetchSheetsData.js",
+    "upload-data": "node scripts/uploadToStorage.js",
+    "verify-data": "node scripts/verify-data.js",
+    "verify-data:ci": "node scripts/verify-data.js --window 14 --tolerance 2",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "apexcharts": "^5.10.6",
+    "csv-parser": "^3.2.0",
+    "date-fns": "^4.1.0",
+    "echarts": "^6.0.0",
+    "firebase": "^12.12.0",
+    "firebase-admin": "^12.7.0",
+    "googleapis": "^171.4.0",
+    "naive-ui": "^2.44.1",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.30",
+    "vue-router": "^4.6.4",
+    "vue3-apexcharts": "^1.11.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.5",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "rollup-plugin-visualizer": "^7.0.1",
+    "tailwindcss": "^3.4.19",
+    "vite": "^8.0.1",
+    "vitest": "^4.1.4"
+  }
+}

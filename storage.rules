@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service firebase.storage {
+  match /b/{bucket}/o {
+    // cache/ 資料夾：僅允許 @fir-corp.com 網域且已驗證信箱的使用者讀取
+    match /cache/{allPaths=**} {
+      allow read: if request.auth != null
+                  && request.auth.token.email != null
+                  && request.auth.token.email.matches('^[^@]+@fir-corp[.]com$')
+                  && request.auth.token.email_verified == true;
+      allow write: if false;
+    }
+
+    // data/ 資料夾：僅允許 @fir-corp.com 網域
+    match /data/{allPaths=**} {
+      allow read: if request.auth != null
+                  && request.auth.token.email != null
+                  && request.auth.token.email.matches('^[^@]+@fir-corp[.]com$')
+                  && request.auth.token.email_verified == true;
+      allow write: if false;
+    }
+
+    // 其他路徑全部拒絕
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}

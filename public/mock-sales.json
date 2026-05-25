@@ -1,0 +1,5145 @@
+{
+  "lastUpdate": "2026-04-08T10:00:00Z",
+  "data": [
+    {
+      "date": "2026-02-01",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "新北市板橋區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2026-02-01",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 105000,
+      "address": "台中市北屯區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-02-01",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 25000,
+      "address": "台北市中山區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-02-02",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 175000,
+      "address": "台北市大安區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-02",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "台北市信義區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2026-02-03",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "嘉義市西區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2026-02-03",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "高雄市三民區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-03",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 96000,
+      "address": "高雄市三民區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-02-03",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台南市中西區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2026-02-04",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 90000,
+      "address": "彰化縣員林市",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2026-02-04",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 540000,
+      "address": "彰化縣員林市",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2026-02-04",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "嘉義市西區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2026-02-04",
+      "channel": "電話",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "台北市大安區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2026-02-05",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 540000,
+      "address": "台北市大安區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2026-02-05",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 150000,
+      "address": "新北市板橋區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2026-02-05",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 168000,
+      "address": "嘉義市西區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2026-02-05",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "高雄市苓雅區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-02-06",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 192000,
+      "address": "台北市信義區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2026-02-06",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 140000,
+      "address": "彰化縣員林市",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2026-02-06",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "桃園市中壢區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2026-02-06",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "彰化縣員林市",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-02-06",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "高雄市鼓山區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-07",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "台南市東區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-02-07",
+      "channel": "竹北店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "新竹縣竹北市",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-02-08",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 720000,
+      "address": "新北市板橋區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2026-02-08",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 192000,
+      "address": "台中市西屯區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2026-02-08",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "彰化縣員林市",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-02-09",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "彰化縣員林市",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2026-02-09",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 200000,
+      "address": "嘉義市西區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-02-09",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "新北市板橋區",
+      "customerName": "張志偉"
+    },
+    {
+      "date": "2026-02-09",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 50000,
+      "address": "桃園市桃園區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-02-10",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 245000,
+      "address": "桃園市中壢區",
+      "customerName": "陳佳蓉"
+    },
+    {
+      "date": "2026-02-10",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 50000,
+      "address": "高雄市前鎮區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "PChome 24h",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 120000,
+      "address": "台中市西屯區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "桃園市中壢區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 630000,
+      "address": "彰化縣員林市",
+      "customerName": "蔡淑芬"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "竹北店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "新竹市東區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "彰化縣彰化市",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-02-11",
+      "channel": "北屯店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "台中市北屯區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "高雄市左營區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "BH官網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "新竹市東區",
+      "customerName": "黃淑芬"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 50000,
+      "address": "台南市中西區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "竹北店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 96000,
+      "address": "新竹市東區",
+      "customerName": "何美珍"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "台中市西屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-02-12",
+      "channel": "達康",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "台中市南屯區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-13",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "新北市板橋區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2026-02-14",
+      "channel": "BH官網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "嘉義市西區",
+      "customerName": "吳佳蓉"
+    },
+    {
+      "date": "2026-02-14",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台中市南屯區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2026-02-15",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 540000,
+      "address": "高雄市左營區",
+      "customerName": "劉淑芬"
+    },
+    {
+      "date": "2026-02-15",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台南市東區",
+      "customerName": "劉建宏"
+    },
+    {
+      "date": "2026-02-15",
+      "channel": "經銷商",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 140000,
+      "address": "新北市三重區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-02-16",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "台中市西屯區",
+      "customerName": "劉美玲"
+    },
+    {
+      "date": "2026-02-16",
+      "channel": "蝦皮購物",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 105000,
+      "address": "台北市信義區",
+      "customerName": "吳雅婷"
+    },
+    {
+      "date": "2026-02-16",
+      "channel": "台南店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 75000,
+      "address": "台南市東區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-02-17",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 60000,
+      "address": "台南市東區",
+      "customerName": "李建宏"
+    },
+    {
+      "date": "2026-02-17",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "台南市東區",
+      "customerName": "劉志偉"
+    },
+    {
+      "date": "2026-02-17",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 245000,
+      "address": "台中市西屯區",
+      "customerName": "李佳蓉"
+    },
+    {
+      "date": "2026-02-18",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 144000,
+      "address": "台北市信義區",
+      "customerName": "張小明"
+    },
+    {
+      "date": "2026-02-18",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 210000,
+      "address": "台中市西屯區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-02-18",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "台中市西屯區",
+      "customerName": "張雅婷"
+    },
+    {
+      "date": "2026-02-18",
+      "channel": "高雄店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "高雄市三民區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-19",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 280000,
+      "address": "桃園市中壢區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-02-19",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 105000,
+      "address": "高雄市左營區",
+      "customerName": "黃雅婷"
+    },
+    {
+      "date": "2026-02-19",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 120000,
+      "address": "新竹市東區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2026-02-19",
+      "channel": "電話",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 75000,
+      "address": "台北市大安區",
+      "customerName": "何美珍"
+    },
+    {
+      "date": "2026-02-20",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "彰化縣彰化市",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-02-20",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 96000,
+      "address": "高雄市鼓山區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "彰化縣員林市",
+      "customerName": "王小明"
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "台南店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "台南市東區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "竹北店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "新竹市東區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "台中市西屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-02-21",
+      "channel": "商用",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 140000,
+      "address": "台中市西區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-02-22",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 90000,
+      "address": "台北市大安區",
+      "customerName": "陳美玲"
+    },
+    {
+      "date": "2026-02-22",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 96000,
+      "address": "台南市東區",
+      "customerName": "王小明"
+    },
+    {
+      "date": "2026-02-22",
+      "channel": "竹北店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "新竹縣竹北市",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "台北市大安區",
+      "customerName": "楊怡君"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 540000,
+      "address": "嘉義市西區",
+      "customerName": "蔡美玲"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "新北市板橋區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "台北市大安區",
+      "customerName": "陳建宏"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "彰化縣員林市",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-02-23",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "台北市信義區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-24",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "高雄市左營區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-02-24",
+      "channel": "電話",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 450000,
+      "address": "台北市大安區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-02-25",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 200000,
+      "address": "新竹市東區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-25",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "台中市北屯區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-02-25",
+      "channel": "電話",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "台北市大安區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-02-26",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "桃園市中壢區",
+      "customerName": "黃小明"
+    },
+    {
+      "date": "2026-02-26",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "彰化縣員林市",
+      "customerName": "李志偉"
+    },
+    {
+      "date": "2026-02-26",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "桃園市中壢區",
+      "customerName": "林志偉"
+    },
+    {
+      "date": "2026-02-26",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "新竹市東區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2026-02-27",
+      "channel": "台南店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "台南市東區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-02-28",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台北市大安區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-02-28",
+      "channel": "商用",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 75000,
+      "address": "台北市信義區",
+      "customerName": "陳怡君"
+    },
+    {
+      "date": "2026-02-28",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "台北市大安區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-03-01",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "新北市板橋區",
+      "customerName": "吳雅婷"
+    },
+    {
+      "date": "2026-03-01",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "台北市大安區",
+      "customerName": "李宗翰"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "高雄市左營區",
+      "customerName": "吳佳蓉"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "高雄市左營區",
+      "customerName": "陳怡君"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "彰化縣員林市",
+      "customerName": "陳怡君"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "新北市板橋區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 25000,
+      "address": "台南市中西區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "經銷商",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "新北市三重區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2026-03-02",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 60000,
+      "address": "新北市三重區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-03-03",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "高雄市左營區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-03-04",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 150000,
+      "address": "嘉義市西區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2026-03-04",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "台南市東區",
+      "customerName": "劉淑芬"
+    },
+    {
+      "date": "2026-03-04",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 45000,
+      "address": "桃園市中壢區",
+      "customerName": "林怡君"
+    },
+    {
+      "date": "2026-03-04",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "新竹市東區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-03-05",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "台北市信義區",
+      "customerName": "蔡美玲"
+    },
+    {
+      "date": "2026-03-05",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 140000,
+      "address": "台北市信義區",
+      "customerName": "劉美玲"
+    },
+    {
+      "date": "2026-03-05",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "彰化縣彰化市",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-03-05",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 45000,
+      "address": "台中市西屯區",
+      "customerName": "陳怡君"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 60000,
+      "address": "桃園市中壢區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 175000,
+      "address": "新北市板橋區",
+      "customerName": "楊俊傑"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "BH官網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 90000,
+      "address": "台北市大安區",
+      "customerName": "黃怡君"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "彰化縣員林市",
+      "customerName": "黃俊傑"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "台中市北屯區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-03-06",
+      "channel": "電話",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "高雄市苓雅區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-03-07",
+      "channel": "竹北店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "新竹市東區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-03-09",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 200000,
+      "address": "高雄市左營區",
+      "customerName": "蔡淑芬"
+    },
+    {
+      "date": "2026-03-09",
+      "channel": "電話",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "高雄市苓雅區",
+      "customerName": "謝明哲"
+    },
+    {
+      "date": "2026-03-09",
+      "channel": "電話",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 140000,
+      "address": "台北市大安區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-03-11",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "台北市信義區",
+      "customerName": "吳建宏"
+    },
+    {
+      "date": "2026-03-11",
+      "channel": "BH官網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "新竹市東區",
+      "customerName": "李淑芬"
+    },
+    {
+      "date": "2026-03-12",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "高雄市左營區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-03-12",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "彰化縣彰化市",
+      "customerName": "謝明哲"
+    },
+    {
+      "date": "2026-03-12",
+      "channel": "北屯店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "台中市北屯區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-03-13",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "嘉義市西區",
+      "customerName": "李淑芬"
+    },
+    {
+      "date": "2026-03-13",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 50000,
+      "address": "桃園市中壢區",
+      "customerName": "楊俊傑"
+    },
+    {
+      "date": "2026-03-13",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 75000,
+      "address": "高雄市三民區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-03-13",
+      "channel": "達康",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "台中市南屯區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-03-14",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 200000,
+      "address": "新北市板橋區",
+      "customerName": "張宗翰"
+    },
+    {
+      "date": "2026-03-14",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "高雄市前鎮區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-03-14",
+      "channel": "達康",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "高雄市鼓山區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-03-15",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "台北市大安區",
+      "customerName": "劉怡君"
+    },
+    {
+      "date": "2026-03-15",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "桃園市中壢區",
+      "customerName": "張志偉"
+    },
+    {
+      "date": "2026-03-16",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 200000,
+      "address": "新竹市東區",
+      "customerName": "吳建宏"
+    },
+    {
+      "date": "2026-03-16",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 210000,
+      "address": "新北市板橋區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2026-03-16",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "高雄市前鎮區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-03-17",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 60000,
+      "address": "新竹市東區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-03-17",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 25000,
+      "address": "彰化縣員林市",
+      "customerName": "何美珍"
+    },
+    {
+      "date": "2026-03-17",
+      "channel": "達康",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "台中市南屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-03-18",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "高雄市左營區",
+      "customerName": "張宗翰"
+    },
+    {
+      "date": "2026-03-19",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "台中市西屯區",
+      "customerName": "林佳蓉"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 15000,
+      "address": "彰化縣員林市",
+      "customerName": "李俊傑"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 210000,
+      "address": "台北市信義區",
+      "customerName": "林志偉"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 48000,
+      "address": "台南市中西區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "竹北店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "新竹市東區",
+      "customerName": "何美珍"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "北屯店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 25000,
+      "address": "台中市西屯區",
+      "customerName": "陳怡君"
+    },
+    {
+      "date": "2026-03-20",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 105000,
+      "address": "台中市西屯區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2026-03-21",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 210000,
+      "address": "新北市板橋區",
+      "customerName": "黃雅婷"
+    },
+    {
+      "date": "2026-03-21",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 245000,
+      "address": "高雄市左營區",
+      "customerName": "林淑芬"
+    },
+    {
+      "date": "2026-03-21",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 105000,
+      "address": "台南市東區",
+      "customerName": "劉雅婷"
+    },
+    {
+      "date": "2026-03-22",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 168000,
+      "address": "新北市板橋區",
+      "customerName": "林雅婷"
+    },
+    {
+      "date": "2026-03-22",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 30000,
+      "address": "桃園市中壢區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2026-03-22",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 270000,
+      "address": "彰化縣員林市",
+      "customerName": "楊雅婷"
+    },
+    {
+      "date": "2026-03-22",
+      "channel": "電話",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台北市大安區",
+      "customerName": "謝明哲"
+    },
+    {
+      "date": "2026-03-23",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 630000,
+      "address": "台中市西屯區",
+      "customerName": "蔡建宏"
+    },
+    {
+      "date": "2026-03-23",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 60000,
+      "address": "新北市三重區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-03-23",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "高雄市鼓山區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-03-23",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "新北市板橋區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-03-24",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 75000,
+      "address": "新竹市東區",
+      "customerName": "黃淑芬"
+    },
+    {
+      "date": "2026-03-24",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台南市東區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-03-24",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 45000,
+      "address": "新竹市東區",
+      "customerName": "謝明哲"
+    },
+    {
+      "date": "2026-03-24",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "台中市西區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-03-25",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "台南市東區",
+      "customerName": "李建宏"
+    },
+    {
+      "date": "2026-03-25",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "新北市板橋區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2026-03-25",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 70000,
+      "address": "台北市信義區",
+      "customerName": "張建宏"
+    },
+    {
+      "date": "2026-03-26",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "新竹市東區",
+      "customerName": "李怡君"
+    },
+    {
+      "date": "2026-03-26",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24000,
+      "address": "高雄市左營區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-03-26",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "台南市中西區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-03-28",
+      "channel": "蝦皮購物",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 280000,
+      "address": "台中市西屯區",
+      "customerName": "張美玲"
+    },
+    {
+      "date": "2026-03-28",
+      "channel": "BH官網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 100000,
+      "address": "彰化縣員林市",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2026-03-28",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "台中市西區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-03-29",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 144000,
+      "address": "台北市信義區",
+      "customerName": "李志偉"
+    },
+    {
+      "date": "2026-03-29",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "高雄市左營區",
+      "customerName": "蔡佳蓉"
+    },
+    {
+      "date": "2026-03-29",
+      "channel": "台南店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 35000,
+      "address": "台南市東區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2026-03-29",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 125000,
+      "address": "台北市大安區",
+      "customerName": "劉佳蓉"
+    },
+    {
+      "date": "2026-03-30",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 175000,
+      "address": "台北市信義區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-03-31",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "新北市板橋區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2026-03-31",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "台南市東區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-01",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 92047,
+      "address": "彰化縣員林市",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-01",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 66975,
+      "address": "彰化縣員林市",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-02-02",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 48336,
+      "address": "新北市三重區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-02-02",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 10582,
+      "address": "新竹市東區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-02-02",
+      "channel": "Friday",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 238567,
+      "address": "台中市西屯區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-02-03",
+      "channel": "東森",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 55327,
+      "address": "高雄市三民區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-03",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 53980,
+      "address": "高雄市左營區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-04",
+      "channel": "員林店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 47303,
+      "address": "彰化縣員林市",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-02-04",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 497320,
+      "address": "台北市中山區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-02-05",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 61732,
+      "address": "新竹縣竹北市",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-02-05",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 108132,
+      "address": "高雄市三民區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-02-06",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 87870,
+      "address": "桃園市中壢區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-02-06",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 54248,
+      "address": "台南市東區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-02-07",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 80977,
+      "address": "台中市西屯區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-02-07",
+      "channel": "Friday",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 172571,
+      "address": "台中市西區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-02-07",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 90169,
+      "address": "高雄市前鎮區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-02-08",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 66486,
+      "address": "台中市南屯區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-02-08",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 239081,
+      "address": "桃園市桃園區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-08",
+      "channel": "商用",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 44701,
+      "address": "台北市大安區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-02-09",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 61505,
+      "address": "台南市東區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-02-09",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 53724,
+      "address": "高雄市左營區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-02-10",
+      "channel": "東森",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 88781,
+      "address": "嘉義市西區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-02-10",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 38195,
+      "address": "台南市中西區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-02-10",
+      "channel": "經銷商",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 181187,
+      "address": "台中市南屯區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-11",
+      "channel": "北屯店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 18302,
+      "address": "台中市西屯區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-02-11",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 37592,
+      "address": "台中市西區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-02-11",
+      "channel": "東森",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 115082,
+      "address": "桃園市中壢區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-02-12",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 113241,
+      "address": "彰化縣彰化市",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-02-12",
+      "channel": "達康",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 20450,
+      "address": "高雄市鼓山區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-02-12",
+      "channel": "竹北店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 35569,
+      "address": "新竹市東區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-02-12",
+      "channel": "BH官網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 76404,
+      "address": "台南市東區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-02-12",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 97218,
+      "address": "台中市西區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-02-13",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 184812,
+      "address": "彰化縣員林市",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-02-13",
+      "channel": "電話",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 287090,
+      "address": "彰化縣彰化市",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-13",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 30572,
+      "address": "高雄市三民區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-02-13",
+      "channel": "商用",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 10807,
+      "address": "台中市西區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-13",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 130982,
+      "address": "彰化縣員林市",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-02-14",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 110818,
+      "address": "桃園市中壢區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-02-14",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 91777,
+      "address": "新竹縣竹北市",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-02-14",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 10460,
+      "address": "彰化縣員林市",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-02-14",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 322623,
+      "address": "台南市東區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-02-15",
+      "channel": "電話",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 10378,
+      "address": "台中市北屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-15",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 533927,
+      "address": "新竹縣竹北市",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-15",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 109314,
+      "address": "高雄市鼓山區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-02-15",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 16114,
+      "address": "台中市西屯區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-02-15",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 48304,
+      "address": "台中市南屯區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-02-16",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 29706,
+      "address": "彰化縣彰化市",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-02-16",
+      "channel": "BH官網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 80848,
+      "address": "桃園市中壢區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-16",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 65763,
+      "address": "台南市東區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-02-16",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 107775,
+      "address": "桃園市桃園區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-02-17",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 34210,
+      "address": "台北市中山區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-02-17",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 25485,
+      "address": "新北市三重區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-02-18",
+      "channel": "Friday",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 484010,
+      "address": "台中市南屯區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-02-18",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 99014,
+      "address": "台中市西區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-02-19",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 52362,
+      "address": "嘉義市西區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-02-19",
+      "channel": "高雄店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 193525,
+      "address": "高雄市苓雅區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-02-19",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 128370,
+      "address": "高雄市前鎮區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-02-19",
+      "channel": "經銷商",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 509000,
+      "address": "台北市大安區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-02-20",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 121420,
+      "address": "台南市中西區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-02-20",
+      "channel": "商用",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 72937,
+      "address": "台南市中西區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-02-20",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 98480,
+      "address": "台南市東區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-02-20",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 150799,
+      "address": "高雄市左營區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-21",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 471778,
+      "address": "台南市東區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-21",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 111120,
+      "address": "新竹縣竹北市",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-21",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 110914,
+      "address": "彰化縣彰化市",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-02-22",
+      "channel": "Friday",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 206640,
+      "address": "桃園市桃園區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-02-22",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 59230,
+      "address": "台南市中西區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-02-22",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 16509,
+      "address": "台北市大安區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-02-23",
+      "channel": "Y購",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 403040,
+      "address": "台中市西屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-23",
+      "channel": "BH官網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 19052,
+      "address": "彰化縣員林市",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-02-23",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 545084,
+      "address": "彰化縣員林市",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-02-23",
+      "channel": "電話",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 115144,
+      "address": "桃園市桃園區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-24",
+      "channel": "Y購",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 68326,
+      "address": "台中市西區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-02-24",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 76810,
+      "address": "新北市三重區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-02-25",
+      "channel": "電話",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 71897,
+      "address": "高雄市鼓山區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-02-25",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 407544,
+      "address": "高雄市前鎮區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-02-25",
+      "channel": "Friday",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 118001,
+      "address": "新竹市東區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-02-25",
+      "channel": "員林店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 133555,
+      "address": "彰化縣員林市",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-02-25",
+      "channel": "經銷商",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 141415,
+      "address": "台中市西區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-26",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 168979,
+      "address": "台中市西屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-02-26",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 162846,
+      "address": "台北市大安區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-02-26",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 127688,
+      "address": "高雄市左營區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-02-27",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 264346,
+      "address": "高雄市三民區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-02-27",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 138695,
+      "address": "高雄市三民區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-27",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 127601,
+      "address": "台中市西屯區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-02-27",
+      "channel": "BH官網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 99142,
+      "address": "台南市中西區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-02-27",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 79373,
+      "address": "彰化縣彰化市",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-02-28",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 51821,
+      "address": "新竹縣竹北市",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-02-28",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 16765,
+      "address": "高雄市前鎮區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-02-28",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 17421,
+      "address": "台中市北屯區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-02-28",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 128068,
+      "address": "桃園市中壢區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-02-28",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 71910,
+      "address": "台南市東區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-03-01",
+      "channel": "Y購",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 49245,
+      "address": "高雄市左營區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-03-01",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 117381,
+      "address": "台中市西屯區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-02",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 139441,
+      "address": "台中市南屯區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-03-02",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 57038,
+      "address": "台中市西屯區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-03-02",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 117289,
+      "address": "彰化縣員林市",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-03-03",
+      "channel": "東森",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 50587,
+      "address": "高雄市前鎮區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-03",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 113776,
+      "address": "台北市信義區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-03-03",
+      "channel": "高雄店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 149585,
+      "address": "高雄市鼓山區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-03-03",
+      "channel": "竹北店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 78493,
+      "address": "新竹市東區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-03-03",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 164659,
+      "address": "台中市北屯區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-03-04",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 20748,
+      "address": "台南市東區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-03-04",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 294959,
+      "address": "彰化縣彰化市",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-03-05",
+      "channel": "Y購",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 417315,
+      "address": "高雄市鼓山區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-03-05",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 24128,
+      "address": "高雄市三民區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-03-05",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 229047,
+      "address": "新竹縣竹北市",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-03-05",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 145847,
+      "address": "台北市大安區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-03-05",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 62355,
+      "address": "台北市信義區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-03-06",
+      "channel": "台南店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 92347,
+      "address": "台南市東區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-03-06",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 18369,
+      "address": "彰化縣員林市",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-03-06",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 20096,
+      "address": "高雄市三民區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-03-07",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 60779,
+      "address": "新竹縣竹北市",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-03-07",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 18707,
+      "address": "彰化縣彰化市",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-07",
+      "channel": "達康",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 98812,
+      "address": "台中市北屯區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-08",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 497583,
+      "address": "新北市板橋區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-03-08",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 82432,
+      "address": "台中市南屯區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-03-08",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 118025,
+      "address": "台南市東區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-03-09",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 93381,
+      "address": "台南市東區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-03-09",
+      "channel": "高雄店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 388981,
+      "address": "高雄市三民區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-10",
+      "channel": "員林店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 336913,
+      "address": "彰化縣員林市",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-03-10",
+      "channel": "竹北店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 475514,
+      "address": "新竹縣竹北市",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-03-11",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 151833,
+      "address": "台中市南屯區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-11",
+      "channel": "達康",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 524397,
+      "address": "高雄市三民區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-03-11",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 29756,
+      "address": "高雄市鼓山區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-12",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 442252,
+      "address": "新北市三重區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-03-12",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 60333,
+      "address": "高雄市三民區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-03-12",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 162799,
+      "address": "台中市南屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-13",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 123042,
+      "address": "彰化縣員林市",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-03-13",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 145936,
+      "address": "新北市三重區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-03-14",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 127400,
+      "address": "台南市東區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-03-14",
+      "channel": "經銷商",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 59658,
+      "address": "高雄市前鎮區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-03-14",
+      "channel": "Y購",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 460658,
+      "address": "台南市東區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-03-14",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 21043,
+      "address": "台北市大安區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-03-14",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 55980,
+      "address": "台中市西屯區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-03-15",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 148152,
+      "address": "台南市中西區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-03-15",
+      "channel": "東森",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 89092,
+      "address": "新北市三重區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-03-16",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 69211,
+      "address": "台北市大安區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-16",
+      "channel": "北屯店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 39930,
+      "address": "台中市北屯區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-03-16",
+      "channel": "BH官網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 130690,
+      "address": "台北市信義區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-03-17",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 118083,
+      "address": "高雄市苓雅區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-03-17",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 469002,
+      "address": "新北市板橋區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-18",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 17782,
+      "address": "新竹市東區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-18",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 34975,
+      "address": "高雄市前鎮區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-18",
+      "channel": "BH官網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 166896,
+      "address": "台北市大安區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-18",
+      "channel": "BH官網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 104724,
+      "address": "桃園市中壢區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-03-19",
+      "channel": "竹北店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 109424,
+      "address": "新竹市東區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-03-19",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 338725,
+      "address": "台中市西屯區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-03-19",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 66265,
+      "address": "嘉義市西區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-03-19",
+      "channel": "電話",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 34616,
+      "address": "台南市東區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-03-19",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 79175,
+      "address": "台南市東區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-03-20",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 18928,
+      "address": "嘉義市西區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-20",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 19656,
+      "address": "彰化縣彰化市",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-03-20",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 57617,
+      "address": "台南市中西區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-03-20",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 36456,
+      "address": "高雄市三民區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-03-21",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 227764,
+      "address": "台中市西屯區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-03-21",
+      "channel": "竹北店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 624843,
+      "address": "新竹市東區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-03-21",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 72146,
+      "address": "高雄市鼓山區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-03-21",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 54748,
+      "address": "新北市三重區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-03-22",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 19204,
+      "address": "高雄市左營區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-03-22",
+      "channel": "BH官網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 90572,
+      "address": "台中市西屯區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-03-22",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 18490,
+      "address": "台中市北屯區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-03-23",
+      "channel": "Y購",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 144527,
+      "address": "台南市東區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-03-23",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 522575,
+      "address": "台中市北屯區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-03-23",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 4,
+      "amount": 86596,
+      "address": "台北市大安區",
+      "customerName": "林美玲"
+    },
+    {
+      "date": "2025-03-23",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 23724,
+      "address": "台中市西區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-03-23",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 56221,
+      "address": "台北市大安區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-03-24",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 39152,
+      "address": "高雄市三民區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-24",
+      "channel": "商用",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 72681,
+      "address": "彰化縣彰化市",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-03-25",
+      "channel": "東森",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 68281,
+      "address": "台北市中山區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-03-25",
+      "channel": "Y購",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 94383,
+      "address": "新北市三重區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-03-26",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 151075,
+      "address": "高雄市前鎮區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2025-03-26",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 343282,
+      "address": "台南市東區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-03-26",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 37119,
+      "address": "台南市中西區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-03-26",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 61930,
+      "address": "台南市中西區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-03-27",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 576827,
+      "address": "台北市信義區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-03-27",
+      "channel": "Y購",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 90720,
+      "address": "台中市西屯區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-03-28",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 61241,
+      "address": "台中市北屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-03-28",
+      "channel": "Friday",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 88141,
+      "address": "台南市東區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-03-29",
+      "channel": "東森",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 127086,
+      "address": "新竹縣竹北市",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-03-29",
+      "channel": "電話",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 359597,
+      "address": "高雄市三民區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-03-30",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 52701,
+      "address": "台南市東區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-03-30",
+      "channel": "達康",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 47269,
+      "address": "高雄市左營區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-03-31",
+      "channel": "電話",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 99129,
+      "address": "台北市大安區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-03-31",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 86765,
+      "address": "高雄市左營區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-04-01",
+      "channel": "高雄店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 95290,
+      "address": "高雄市苓雅區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-01",
+      "channel": "Y購",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 58430,
+      "address": "台中市西區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-01",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 102748,
+      "address": "台中市南屯區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-04-01",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 66362,
+      "address": "台中市西屯區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-02",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 90558,
+      "address": "嘉義市西區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-02",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 171481,
+      "address": "台中市西區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-04-02",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 195907,
+      "address": "台北市中山區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-04-03",
+      "channel": "北屯店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 16601,
+      "address": "台中市北屯區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-04-03",
+      "channel": "高雄店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 445110,
+      "address": "高雄市三民區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-04-03",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 65376,
+      "address": "高雄市三民區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-03",
+      "channel": "Y購",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 20186,
+      "address": "台中市西屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-04-03",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 139944,
+      "address": "台中市西區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-04",
+      "channel": "電話",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 74611,
+      "address": "高雄市三民區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-04",
+      "channel": "BH官網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 54519,
+      "address": "彰化縣員林市",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-04-04",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 57740,
+      "address": "台中市南屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-04",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 40240,
+      "address": "嘉義市西區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-04-04",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 59279,
+      "address": "台南市中西區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-05",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 20597,
+      "address": "台南市中西區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-04-05",
+      "channel": "電話",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 83627,
+      "address": "新北市板橋區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-04-05",
+      "channel": "東森",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 94519,
+      "address": "桃園市中壢區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-05",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 384266,
+      "address": "台南市東區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-04-05",
+      "channel": "Momo購物網",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 79543,
+      "address": "台南市東區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-04-06",
+      "channel": "蝦皮購物",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 163856,
+      "address": "台中市北屯區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-04-06",
+      "channel": "達康",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 143063,
+      "address": "新竹市東區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-07",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 341866,
+      "address": "台中市北屯區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-04-07",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 139525,
+      "address": "高雄市前鎮區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-07",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 286362,
+      "address": "高雄市苓雅區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-04-08",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 126762,
+      "address": "高雄市苓雅區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-04-08",
+      "channel": "電話",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 81362,
+      "address": "高雄市三民區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-09",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 135434,
+      "address": "彰化縣彰化市",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-04-09",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 112294,
+      "address": "高雄市三民區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-09",
+      "channel": "達康",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 161235,
+      "address": "台南市東區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-04-10",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 61825,
+      "address": "新竹市東區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-04-10",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 68243,
+      "address": "高雄市前鎮區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-04-10",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 22705,
+      "address": "台北市信義區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-10",
+      "channel": "Y購",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 140199,
+      "address": "高雄市前鎮區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-10",
+      "channel": "Y購",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 80974,
+      "address": "台北市中山區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-11",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 10975,
+      "address": "新竹縣竹北市",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-04-11",
+      "channel": "蝦皮購物",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 32444,
+      "address": "新北市三重區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-11",
+      "channel": "BH官網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 117982,
+      "address": "高雄市前鎮區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-04-11",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 1,
+      "amount": 65164,
+      "address": "台南市中西區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-04-11",
+      "channel": "竹北店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 212452,
+      "address": "新竹縣竹北市",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-12",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 478582,
+      "address": "台南市中西區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-04-12",
+      "channel": "達康",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 22804,
+      "address": "彰化縣員林市",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-04-13",
+      "channel": "Momo購物網",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 36415,
+      "address": "桃園市中壢區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-13",
+      "channel": "好好運動",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 3,
+      "amount": 202041,
+      "address": "新北市三重區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-13",
+      "channel": "電話",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 52967,
+      "address": "高雄市鼓山區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-14",
+      "channel": "經銷商",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 18371,
+      "address": "嘉義市西區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-14",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 82784,
+      "address": "彰化縣員林市",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-14",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 154065,
+      "address": "高雄市左營區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2025-04-14",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 24174,
+      "address": "台南市東區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-04-14",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 111761,
+      "address": "彰化縣員林市",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-04-15",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 77629,
+      "address": "高雄市苓雅區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-15",
+      "channel": "東森",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 61228,
+      "address": "高雄市左營區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-04-16",
+      "channel": "竹北店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 129204,
+      "address": "新竹縣竹北市",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-04-16",
+      "channel": "經銷商",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 370162,
+      "address": "嘉義市西區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-16",
+      "channel": "好好運動",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 6,
+      "amount": 122559,
+      "address": "新北市板橋區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-04-17",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 53565,
+      "address": "高雄市鼓山區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-17",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 17088,
+      "address": "台南市東區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-04-17",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 576932,
+      "address": "高雄市左營區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-04-17",
+      "channel": "Friday",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 79996,
+      "address": "高雄市鼓山區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-04-17",
+      "channel": "達康",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 143414,
+      "address": "台北市大安區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2025-04-18",
+      "channel": "好好運動",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 102146,
+      "address": "台北市中山區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-18",
+      "channel": "東森",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 3,
+      "amount": 36883,
+      "address": "高雄市前鎮區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-18",
+      "channel": "蝦皮購物",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 497859,
+      "address": "新竹市東區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2025-04-18",
+      "channel": "PChome 24h",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 370826,
+      "address": "台北市信義區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-19",
+      "channel": "台南店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 23671,
+      "address": "台南市中西區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-04-19",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 46577,
+      "address": "高雄市鼓山區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2025-04-19",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 136479,
+      "address": "高雄市左營區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-04-19",
+      "channel": "竹北店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 223553,
+      "address": "新竹縣竹北市",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-20",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 6,
+      "amount": 62038,
+      "address": "高雄市前鎮區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-04-20",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 529914,
+      "address": "台北市大安區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-20",
+      "channel": "商用",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 84504,
+      "address": "新竹縣竹北市",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-20",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 158083,
+      "address": "台中市南屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2025-04-21",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 27214,
+      "address": "台中市西區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-04-21",
+      "channel": "Y購",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 24161,
+      "address": "桃園市中壢區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-21",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 101075,
+      "address": "彰化縣彰化市",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-21",
+      "channel": "台南店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 67165,
+      "address": "台南市中西區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-04-22",
+      "channel": "台南店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 200344,
+      "address": "台南市中西區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2025-04-22",
+      "channel": "商用",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 8,
+      "amount": 158642,
+      "address": "桃園市桃園區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2025-04-22",
+      "channel": "東森",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 68004,
+      "address": "台北市信義區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2025-04-22",
+      "channel": "PChome 24h",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 54775,
+      "address": "高雄市苓雅區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-23",
+      "channel": "台南店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 46777,
+      "address": "台南市東區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-04-23",
+      "channel": "達康",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 2,
+      "amount": 35105,
+      "address": "彰化縣彰化市",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-24",
+      "channel": "東森",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 25005,
+      "address": "台中市西屯區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-04-24",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 8,
+      "amount": 138469,
+      "address": "高雄市苓雅區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-04-24",
+      "channel": "BH官網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 495955,
+      "address": "台中市西區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2025-04-25",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 3,
+      "amount": 84372,
+      "address": "台中市北屯區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2025-04-25",
+      "channel": "高雄店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 81612,
+      "address": "高雄市鼓山區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-25",
+      "channel": "蝦皮購物",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 41736,
+      "address": "高雄市前鎮區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-25",
+      "channel": "經銷商",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 201627,
+      "address": "嘉義市西區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2025-04-26",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 8,
+      "amount": 535742,
+      "address": "台南市東區",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2025-04-26",
+      "channel": "經銷商",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 4,
+      "amount": 48468,
+      "address": "彰化縣員林市",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2025-04-27",
+      "channel": "高雄店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 191847,
+      "address": "高雄市三民區",
+      "customerName": "王建宏"
+    },
+    {
+      "date": "2025-04-27",
+      "channel": "東森",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 4,
+      "amount": 114937,
+      "address": "台中市西屯區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-27",
+      "channel": "電話",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 346654,
+      "address": "台北市信義區",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2025-04-28",
+      "channel": "台南店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 96415,
+      "address": "台南市東區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-04-28",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 35145,
+      "address": "新北市板橋區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2025-04-28",
+      "channel": "Y購",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 209554,
+      "address": "台北市大安區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-29",
+      "channel": "Friday",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 1,
+      "amount": 25206,
+      "address": "台中市南屯區",
+      "customerName": "黃建文"
+    },
+    {
+      "date": "2025-04-29",
+      "channel": "好好運動",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 54034,
+      "address": "高雄市前鎮區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2025-04-29",
+      "channel": "Y購",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 6,
+      "amount": 97996,
+      "address": "高雄市三民區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2025-04-29",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 78042,
+      "address": "台中市北屯區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2025-04-30",
+      "channel": "商用",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 175238,
+      "address": "高雄市前鎮區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2025-04-30",
+      "channel": "PChome 24h",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 5,
+      "amount": 88979,
+      "address": "高雄市前鎮區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2025-04-30",
+      "channel": "達康",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 309696,
+      "address": "新竹市東區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2025-04-30",
+      "channel": "商用",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 124228,
+      "address": "新北市板橋區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 56466,
+      "address": "嘉義市西區",
+      "customerName": "張淑芬"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "經銷商",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 6,
+      "amount": 232823,
+      "address": "台北市信義區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "台南店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 89892,
+      "address": "台南市東區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 105662,
+      "address": "彰化縣彰化市",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "竹北店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 5,
+      "amount": 77656,
+      "address": "新竹市東區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "竹北店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 7,
+      "amount": 195008,
+      "address": "新竹市東區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "員林店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 81415,
+      "address": "彰化縣員林市",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "高雄店",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 24692,
+      "address": "高雄市前鎮區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 7,
+      "amount": 293592,
+      "address": "台中市西屯區",
+      "customerName": "蔡宗翰"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 47737,
+      "address": "台中市西區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "東森",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 761766,
+      "address": "台北市中山區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 1,
+      "amount": 28297,
+      "address": "新北市三重區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "東森",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 78055,
+      "address": "彰化縣彰化市",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-04-04",
+      "channel": "蝦皮購物",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 190954,
+      "address": "桃園市中壢區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2026-04-04",
+      "channel": "高雄店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 8,
+      "amount": 295831,
+      "address": "高雄市左營區",
+      "customerName": "楊小明"
+    },
+    {
+      "date": "2026-04-05",
+      "channel": "Friday",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 7,
+      "amount": 664136,
+      "address": "台南市東區",
+      "customerName": "蘇建宏"
+    },
+    {
+      "date": "2026-04-05",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 7,
+      "amount": 174310,
+      "address": "台南市東區",
+      "customerName": "楊建宏"
+    },
+    {
+      "date": "2026-04-06",
+      "channel": "Friday",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 2,
+      "amount": 53222,
+      "address": "台南市中西區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-04-06",
+      "channel": "竹北店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 79185,
+      "address": "新竹市東區",
+      "customerName": "黃志偉"
+    },
+    {
+      "date": "2026-04-06",
+      "channel": "北屯店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 144813,
+      "address": "台中市西區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-04-07",
+      "channel": "Friday",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 5,
+      "amount": 516335,
+      "address": "桃園市桃園區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2026-04-07",
+      "channel": "PChome 24h",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 142900,
+      "address": "嘉義市西區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2026-04-07",
+      "channel": "北屯店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 1,
+      "amount": 29871,
+      "address": "台中市北屯區",
+      "customerName": "劉宗翰"
+    },
+    {
+      "date": "2026-04-07",
+      "channel": "達康",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 126084,
+      "address": "高雄市左營區",
+      "customerName": "張俊傑"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "員林店",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 1,
+      "amount": 16439,
+      "address": "彰化縣彰化市",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "北屯店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 5,
+      "amount": 187301,
+      "address": "台中市南屯區",
+      "customerName": "鄭淑芬"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "商用",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 2,
+      "amount": 31737,
+      "address": "彰化縣彰化市",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 83737,
+      "address": "彰化縣彰化市",
+      "customerName": "吳宗翰"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "好好運動",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 7,
+      "amount": 116040,
+      "address": "高雄市三民區",
+      "customerName": "陳小明"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "Momo購物網",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 5,
+      "amount": 120000,
+      "address": "台中市北屯區",
+      "customerName": "王大明"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "蝦皮購物",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 3,
+      "amount": 72000,
+      "address": "台中市北屯區",
+      "customerName": "陳雅婷"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "PChome 24h",
+      "productCode": "H919CZ",
+      "productName": "H919CZ 跑步機",
+      "quantity": 4,
+      "amount": 96000,
+      "address": "台中市西屯區",
+      "customerName": "張志豪"
+    },
+    {
+      "date": "2026-04-04",
+      "channel": "Momo購物網",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 2,
+      "amount": 180000,
+      "address": "台中市北屯區",
+      "customerName": "蔡俊傑"
+    },
+    {
+      "date": "2026-04-01",
+      "channel": "高雄店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 6,
+      "amount": 540000,
+      "address": "高雄市三民區",
+      "customerName": "周小華"
+    },
+    {
+      "date": "2026-04-02",
+      "channel": "台南店",
+      "productCode": "G33",
+      "productName": "G33 按摩椅",
+      "quantity": 4,
+      "amount": 360000,
+      "address": "台南市東區",
+      "customerName": "楊志偉"
+    },
+    {
+      "date": "2026-04-03",
+      "channel": "北屯店",
+      "productCode": "FIT3102B",
+      "productName": "FIT3102B 飛輪車",
+      "quantity": 3,
+      "amount": 75000,
+      "address": "台中市北屯區",
+      "customerName": "林俊傑"
+    },
+    {
+      "date": "2026-04-05",
+      "channel": "員林店",
+      "productCode": "TM200",
+      "productName": "TM200 橢圓機",
+      "quantity": 2,
+      "amount": 70000,
+      "address": "彰化縣員林市",
+      "customerName": "許雅婷"
+    },
+    {
+      "date": "2026-04-05",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 10,
+      "amount": 150000,
+      "address": "台北市大安區",
+      "customerName": "蔡志偉"
+    },
+    {
+      "date": "2026-04-06",
+      "channel": "蝦皮購物",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 8,
+      "amount": 120000,
+      "address": "新北市板橋區",
+      "customerName": "陳宗翰"
+    },
+    {
+      "date": "2026-04-07",
+      "channel": "PChome 24h",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 12,
+      "amount": 180000,
+      "address": "桃園市中壢區",
+      "customerName": "楊美玲"
+    },
+    {
+      "date": "2026-04-08",
+      "channel": "Momo購物網",
+      "productCode": "AB50",
+      "productName": "AB50 健身車",
+      "quantity": 15,
+      "amount": 225000,
+      "address": "台北市信義區",
+      "customerName": "王建宏"
+    }
+  ]
+}

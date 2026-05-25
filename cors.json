@@ -1,0 +1,7 @@
+[
+  {
+    "origin": ["https://your-demo-project.web.app", "http://localhost:5173", "http://localhost:4173"],
+    "method": ["GET"],
+    "maxAgeSeconds": 3600
+  }
+]

@@ -7,8 +7,13 @@ import { google } from 'googleapis';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const LOCAL_FILE = path.join(ROOT, 'public', 'data', 'real-sales.json');
-const SPREADSHEET_ID = process.env.SPREADSHEET_ID || 'SPREADSHEET_ID_REQUIRED';
+const SPREADSHEET_ID = process.env.SPREADSHEET_ID || '';
 const salesRegex = /20\d{2}[TＴ]9銷量/;
+
+if (!SPREADSHEET_ID) {
+  console.error('SPREADSHEET_ID is required.');
+  process.exit(1);
+}
 
 // ─── 動態載入常數 ────────────────────────────────────────────────────────────
 const { CHANNEL_MAP, EXCLUDE_KEYWORDS } = await import(
@@ -19,8 +24,6 @@ const { CHANNEL_MAP, EXCLUDE_KEYWORDS } = await import(
 const authOptions = { scopes: ['https://www.googleapis.com/auth/spreadsheets.readonly'] };
 if (process.env.GOOGLE_CREDENTIALS_JSON) {
   authOptions.credentials = JSON.parse(process.env.GOOGLE_CREDENTIALS_JSON);
-} else {
-  authOptions.keyFile = path.join(ROOT, 'google-credentials.json');
 }
 const auth = new google.auth.GoogleAuth(authOptions);
 const sheets = google.sheets({ version: 'v4', auth });

@@ -39,8 +39,6 @@ function normalizeBrandName(rawName) {
 const authOptions = { scopes: ['https://www.googleapis.com/auth/spreadsheets.readonly'] };
 if (process.env.GOOGLE_CREDENTIALS_JSON) {
   authOptions.credentials = JSON.parse(process.env.GOOGLE_CREDENTIALS_JSON);
-} else {
-  authOptions.keyFile = path.join(ROOT, 'google-credentials.json');
 }
 const auth = new google.auth.GoogleAuth(authOptions);
 const sheets = google.sheets({ version: 'v4', auth });
@@ -126,8 +124,10 @@ async function fetchSheetData(spreadsheetId, range) {
 // 主程式執行區
 // ==========================================
 async function run() {
-  // 🌟 優先讀 env var SPREADSHEET_ID（CI 注入），fallback 為 dev 預設值
-  const THE_SHEET_ID = process.env.SPREADSHEET_ID || 'SPREADSHEET_ID_REQUIRED';
+  const THE_SHEET_ID = process.env.SPREADSHEET_ID || '';
+  if (!THE_SHEET_ID) {
+    throw new Error('SPREADSHEET_ID is required.');
+  }
 
   console.log('🚀 開始從單一 Google Sheet 同步所有資料...');
   if (!fsSync.existsSync(OUTPUT_DIR)) {

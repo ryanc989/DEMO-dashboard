@@ -8,6 +8,11 @@ node_modules/
 .env.demo.local
 functions/.env
 
+# Local agent/editor state
+.claude/settings.json
+.claude/settings.local.json
+.firebase/
+
 # Build
 dist/
 dist-ssr/
@@ -27,7 +32,9 @@ dist-ssr/
 Thumbs.db
 
 google-credentials.json
+debug_sheet.json
 
 # Sensitive data (fetched at build time, never commit)
+public/data/
 public/data/*.csv
 public/data/real-*.json

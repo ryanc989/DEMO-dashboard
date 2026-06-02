@@ -21,13 +21,12 @@ let credential;
 if (process.env.GOOGLE_CREDENTIALS_JSON) {
   const parsed = JSON.parse(process.env.GOOGLE_CREDENTIALS_JSON);
   credential = admin.credential.cert(parsed);
-} else {
-  const keyPath = path.join(ROOT, 'google-credentials.json');
-  const raw = await fs.readFile(keyPath, 'utf8');
-  credential = admin.credential.cert(JSON.parse(raw));
 }
 
-admin.initializeApp({ credential, storageBucket: BUCKET });
+admin.initializeApp({
+  ...(credential ? { credential } : {}),
+  storageBucket: BUCKET,
+});
 const bucket = admin.storage().bucket();
 
 const FILES = [

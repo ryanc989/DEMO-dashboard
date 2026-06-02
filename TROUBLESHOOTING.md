@@ -1,5 +1,44 @@
 # Troubleshooting
 
+## Demo 環境問題
+
+### Demo 的頁面瀏覽出現在正式 GA4 報表
+
+**症狀**：正式 Firebase Analytics 專案出現 `VistaPulse Demo` 或其他 demo 頁面標題的流量，與正式用戶資料混在一起。
+
+**根因**：本機 `.env` 的 `VITE_FIREBASE_MEASUREMENT_ID` 設為正式 GA4 串流 ID（`G-ZSJJSS7PEV`），`src/firebase/config.js` 無條件初始化 `getAnalytics()`，導致 demo 的每次 page_view 都打進正式 GA4。
+
+**解法**：
+1. 確認 `.env` 的 `VITE_FIREBASE_PROJECT_ID` 是 demo/staging 專案，**不是**正式 Firebase 專案
+2. 確認 `VITE_FIREBASE_MEASUREMENT_ID` 是 `vistaboard-demo` 自己的 GA stream（`G-ETFD2279ZZ`），或留空停用 Analytics
+3. `src/firebase/config.js` 已有條件初始化防護：`measurementId` 為空時不會呼叫 `getAnalytics()`
+
+**已累積的 demo 資料**：無法從程式碼回溯清除，需至 GA4 Console 用 hostname 或資料篩選排除。
+
+---
+
+### Firebase CLI 操作到了公司帳號/專案
+
+**症狀**：`firebase apps:create`、`firebase deploy` 等指令操作到了 `ryan.chao@fir-corp.com` 帳號下的公司專案。
+
+**原因**：本機 Firebase CLI 全域預設帳號是公司帳號；在沒有目錄綁定的情況下，所有指令都走公司帳號。
+
+**解法**：
+```bash
+# 1. 確認目前目錄作用帳號
+firebase login:list   # 最上面那行是作用帳號
+
+# 2. 切換本目錄預設帳號為個人帳號（只需做一次）
+firebase login:use naiviang2@gmail.com
+
+# 3. 若個人帳號尚未加入 CLI
+firebase login:add naiviang2@gmail.com
+```
+
+**預防**：每次在新目錄執行 Firebase 指令前，先瞄一眼 `firebase login:list` 的第一行。
+
+---
+
 ## 登入問題
 
 ### 登入後跳回登入頁（無限循環）
@@ -204,7 +243,7 @@ const ALLOWED_ORIGINS = new Set([
 **原因**：Service Account 沒有 Google Sheets API 存取權，或 Sheets 未分享給該 Service Account。
 
 **排查步驟**：
-1. 確認 Service Account email（格式：`xxx@fd-dashboard-c.iam.gserviceaccount.com`）
+1. 確認 Service Account email（格式：`xxx@your-demo-project.iam.gserviceaccount.com`）
 2. 在 Google Sheets → 分享 → 貼上 Service Account email → 設定「檢視者」權限
 
 ### `invalid_grant` / Token 過期

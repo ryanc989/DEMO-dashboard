@@ -460,7 +460,7 @@ Step 5：計算各項指標
 | 授權層（後端 Functions）| Firebase ID Token 驗證 + `@fir-corp.com` 網域過濾 | `functions/index.js:requireFirCorpUser` |
 | 授權層（後端 Storage）| Firebase Storage Security Rules | `storage.rules` |
 | GCS Bucket 公開存取 | 已移除 `allUsers` objectViewer，直接 URL 存取回傳 403 | GCS IAM Policy |
-| API 跨域 | CORS 白名單（限 `fd-dashboard-c.web.app` + localhost）| `functions/index.js:ALLOWED_ORIGINS` |
+| API 跨域 | CORS 白名單（限 demo/staging Hosting 網域 + localhost）| `functions/index.js:ALLOWED_ORIGINS` |
 | syncSheets / syncSales 觸發保護 | Shared secret（`x-sync-secret` Header 限定）| `functions/index.js` |
 | 服務帳號 | GCP ADC，最小權限（只讀 Sheets + 讀寫指定 Storage bucket）| GCP IAM |
 | 機密管理 | Service Account JSON 不進版控；ADC 模式本機不需金鑰檔案 | `.gitignore` / Git pre-commit hook |

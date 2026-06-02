@@ -1,34 +1,47 @@
 # Environment Variables
 
-## 前端（Vite / `.env.local`）
+## 前端（Vite / `.env`）
 
 以 `VITE_` 為前綴，會被打包進瀏覽器 bundle，**不可放機密資訊**。
 
+> **Demo 專案注意**：本機開發使用 `.env`（已在 `.gitignore` 排除）。`VITE_DATA_MODE=mock` 是安全預設，**不可改為 `live`** 除非明確進行 staging 測試。Firebase 專案必須使用 demo/staging 專案，**絕對不可**指向正式專案 `fd-dashboard-c` 或 `fir-overview-44ffe`。
+
 | 變數名稱 | 必要 | 說明 |
 |---------|------|------|
+| `VITE_DATA_MODE` | ✅ | `mock`（預設）或 `live`；mock 模式從 `public/mock-*.json` 讀取，不呼叫 Cloud Functions |
+| `VITE_MOCK_SCENARIO` | 選填 | mock 情境，目前值為 `tw-saas` |
+| `VITE_DEMO_CURRENT_DATE` | 選填 | mock 模式下的「今天」，格式 `YYYY-MM-DD`，用於期間計算 |
+| `VITE_FUNCTIONS_BASE_URL` | 選填 | Cloud Functions 基底 URL，`live` 模式必填；`mock` 模式留空 |
 | `VITE_FIREBASE_API_KEY` | ✅ | Firebase Web API Key（非機密，Firebase Console 公開）|
 | `VITE_FIREBASE_AUTH_DOMAIN` | ✅ | Firebase Auth 網域，格式 `<project>.firebaseapp.com` |
-| `VITE_FIREBASE_PROJECT_ID` | ✅ | Firebase 專案 ID，例如 `fd-dashboard-c` |
-| `VITE_FIREBASE_STORAGE_BUCKET` | ✅ | Storage bucket，例如 `your-demo-project.firebasestorage.app` |
+| `VITE_FIREBASE_PROJECT_ID` | ✅ | Firebase 專案 ID（demo 專案：`vistaboard-demo`）|
+| `VITE_FIREBASE_STORAGE_BUCKET` | ✅ | Storage bucket |
 | `VITE_FIREBASE_MESSAGING_SENDER_ID` | ✅ | Firebase Cloud Messaging Sender ID |
 | `VITE_FIREBASE_APP_ID` | ✅ | Firebase App ID |
-| `VITE_FIREBASE_MEASUREMENT_ID` | 選填 | Firebase Analytics Measurement ID（`G-XXXXXXXX`）|
+| `VITE_FIREBASE_MEASUREMENT_ID` | 選填 | Firebase Analytics Measurement ID（`G-XXXXXXXX`）；**留空則完全停用 Analytics**，不會向任何 GA4 串流送出資料 |
 
 取得方式：Firebase Console → 專案設定 → 你的應用程式 → Firebase SDK 設定。
 
-### `.env.local` 範例
+**Analytics 行為**：`src/firebase/config.js` 只在 `measurementId` 有值時才初始化 `getAnalytics()`。若不需要追蹤（例如本機開發、純 mock 演示），將 `VITE_FIREBASE_MEASUREMENT_ID` 留空即可確保不發出任何 GA 請求。
+
+### `.env` 範例（demo 本機開發）
 
 ```ini
+VITE_DATA_MODE=mock
+VITE_MOCK_SCENARIO=tw-saas
+VITE_DEMO_CURRENT_DATE=2026-05-25
+VITE_FUNCTIONS_BASE_URL=
+
 VITE_FIREBASE_API_KEY=AIzaSy...
-VITE_FIREBASE_AUTH_DOMAIN=fd-dashboard-c.firebaseapp.com
-VITE_FIREBASE_PROJECT_ID=fd-dashboard-c
-VITE_FIREBASE_STORAGE_BUCKET=your-demo-project.firebasestorage.app
-VITE_FIREBASE_MESSAGING_SENDER_ID=123456789
-VITE_FIREBASE_APP_ID=1:123456789:web:abc123
+VITE_FIREBASE_AUTH_DOMAIN=vistaboard-demo.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=vistaboard-demo
+VITE_FIREBASE_STORAGE_BUCKET=vistaboard-demo.firebasestorage.app
+VITE_FIREBASE_MESSAGING_SENDER_ID=000000000000
+VITE_FIREBASE_APP_ID=1:000000000000:web:abc123
 VITE_FIREBASE_MEASUREMENT_ID=G-XXXXXXXX
 ```
 
-`.env.local` 已在 `.gitignore` 排除，**不可 commit**。
+`.env` 已在 `.gitignore` 排除，**不可 commit**。
 
 ---
 
@@ -40,7 +53,7 @@ VITE_FIREBASE_MEASUREMENT_ID=G-XXXXXXXX
 |---------|------|------|
 | `GOOGLE_CREDENTIALS_JSON` | CI 必要 | Service Account JSON 的**完整字串**（非檔案路徑），僅用於 CI/CD 環境 |
 | `FIREBASE_STORAGE_BUCKET` | ✅ | 上傳目標 bucket 名稱，例如 `your-demo-cache-bucket.firebasestorage.app` |
-| `SPREADSHEET_ID` | 選填 | Google Sheets ID（預設已 hardcode，CI 可覆寫）|
+| `SPREADSHEET_ID` | ✅ | Google Sheets ID，必須由環境變數提供 |
 
 ### 本機開發：使用 Application Default Credentials（ADC）
 
@@ -68,8 +81,8 @@ Functions 部署於 GCP，透過 **Application Default Credentials** 自動取�
 `SPREADSHEET_ID` 與 `BUCKET_NAME` 目前 hardcode 於 `functions/index.js`：
 
 ```js
-const SPREADSHEET_ID = 'SPREADSHEET_ID_REQUIRED';
-const BUCKET_NAME    = 'your-demo-cache-bucket';
+const SPREADSHEET_ID = process.env.SPREADSHEET_ID;
+const BUCKET_NAME    = process.env.FIREBASE_STORAGE_BUCKET;
 ```
 
 ---
@@ -164,7 +177,7 @@ fi
 ### 萬一 Service Account 金鑰外洩
 
 1. **立即**在 GCP Console → IAM → Service Accounts → 找到對應帳號 → 停用或刪除該金鑰
-2. 產生新金鑰，更新 CI secret 與本機 `google-credentials.json`
+2. 產生新金鑰並更新 CI secret；本機開發維持使用 ADC
 3. 確認 GCP 稽核日誌（Cloud Audit Logs）無異常使用記錄
 4. 若金鑰已 commit 進 git history，需用 `git filter-repo` 清除 history 並強制推送（需所有協作者重新 clone）
 
